@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|28.1|[Ra1](files/firmware/ra1_firmware_28.1.hex "Ra1 firmware V28.1") [Ra2](files/firmware/ra2_firmware_28.1.hex "Ra2 firmware V28.1")|RS41/RS92: Detect ozone sonde.<br>Misc: Fix sonde names missing for several sonde types.|
 |27|[Ra1](files/firmware/ra1_firmware_27.0.hex "Ra1 firmware V27") [Ra2](files/firmware/ra2_firmware_27.0.hex "Ra2 firmware V27")|DFM: Show temperature.<br>RS41: Show temperature.<br>RS92: Improve error correction by guessing fields of the codeword.<br>C50: Send more sensor values.<br>Misc: Improved handling when sonde name is still unknown.<br>**Must update app to V16**|
 |26.1|[Ra1](files/firmware/ra1_firmware_26.1.hex "Ra1 firmware V26.1") [Ra2](files/firmware/ra2_firmware_26.1.hex "Ra2 firmware V26.1")|DFM/RS41/M10: Send speed+direction if available<br>Primitive band scan<br>Misc: Enable UART hardware handshake for BLE port|
 |25|[Ra1](files/firmware/ra1_firmware_25.0.hex "Ra1 firmware V25") [Ra2](files/firmware/ra2_firmware_25.0.hex "Ra2 firmware V25")|C50: Show temperature and TX power.<br>C34/C50: No detection delay for new sonde.<br>C34/C50: Send raw data for log.<br>Fix: Deleting sonde from list failed for current sonde.|
