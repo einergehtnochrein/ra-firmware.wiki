@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|30.1|[Ra1](files/firmware/ra1_firmware_30.1.hex "Ra1 firmware V30.1") [Ra2](files/firmware/ra2_firmware_30.1.hex "Ra2 firmware V30.1")|Fix RSSI for frames in receive list.<br>Fully automatic attenuator control. Drop manual control.|
 |29|[Ra1](files/firmware/ra1_firmware_29.0.hex "Ra1 firmware V29.0") [Ra2](files/firmware/ra2_firmware_29.0.hex "Ra2 firmware V29.0")|BEACON: Add new decoder for 406 MHz distress beacons.<br>Ra1: Change EZH PDM library from 2.6 MBit/s to 3.25 MBit/s.<br>ADF7021: Restructered driver for easier handling.|
 |28.1|[Ra1](files/firmware/ra1_firmware_28.1.hex "Ra1 firmware V28.1") [Ra2](files/firmware/ra2_firmware_28.1.hex "Ra2 firmware V28.1")|RS41/RS92: Detect ozone sonde.<br>Misc: Fix sonde names missing for several sonde types.|
 |27|[Ra1](files/firmware/ra1_firmware_27.0.hex "Ra1 firmware V27") [Ra2](files/firmware/ra2_firmware_27.0.hex "Ra2 firmware V27")|DFM: Show temperature.<br>RS41: Show temperature.<br>RS92: Improve error correction by guessing fields of the codeword.<br>C50: Send more sensor values.<br>Misc: Improved handling when sonde name is still unknown.<br>**Must update app to V16**|
