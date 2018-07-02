@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|31.0|[Ra1](files/firmware/ra1_firmware_31.0.hex "Ra1 firmware V31.0") [Ra2](files/firmware/ra2_firmware_31.0.hex "Ra2 firmware V31.0")|Fix removal from scanner list.<br>Ignore RX packets during frequency change.<br>RS41/C50: Send "descent" flag.<br>RS41: Report battery voltage.<br>RS41: Report model name (e.g. RS41-SGP).<br>RS41: Enable raw data logging.<br>RS92: Ignore satellites with bad SNR (< 3).<br>RS92: Simplify climb rate estimation (leave it to app).<br>RS92: Report #sats used for position solution.<br>|
 |30.3|[Ra1](files/firmware/ra1_firmware_30.3.hex "Ra1 firmware V30.3") [Ra2](files/firmware/ra2_firmware_30.3.hex "Ra2 firmware V30.3")|Last fix of automatic attenuator logic for today...|
 |29|[Ra1](files/firmware/ra1_firmware_29.0.hex "Ra1 firmware V29.0") [Ra2](files/firmware/ra2_firmware_29.0.hex "Ra2 firmware V29.0")|BEACON: Add new decoder for 406 MHz distress beacons.<br>Ra1: Change EZH PDM library from 2.6 MBit/s to 3.25 MBit/s.<br>ADF7021: Restructered driver for easier handling.|
 |28.1|[Ra1](files/firmware/ra1_firmware_28.1.hex "Ra1 firmware V28.1") [Ra2](files/firmware/ra2_firmware_28.1.hex "Ra2 firmware V28.1")|RS41/RS92: Detect ozone sonde.<br>Misc: Fix sonde names missing for several sonde types.|
