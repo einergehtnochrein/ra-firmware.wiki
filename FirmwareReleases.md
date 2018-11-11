@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|32.1|[Ra1](files/firmware/ra1_firmware_32.1.hex "Ra1 firmware V32.1") [Ra2](files/firmware/ra2_firmware_32.1.hex "Ra2 firmware V32.1")|PILOTSONDE: Evaluate frame CRC. Drop invalid frames.<br>|
 |32.0|[Ra1](files/firmware/ra1_firmware_32.0.hex "Ra1 firmware V32.0") [Ra2](files/firmware/ra2_firmware_32.0.hex "Ra2 firmware V32.0")|RS41: Protect against invalid GPS position.<br>BEACON: Support additional message format.<br>PILOTSONDE: Add new decoder for Meteomodem PilotSonde.<br>|
 |31.0|[Ra1](files/firmware/ra1_firmware_31.0.hex "Ra1 firmware V31.0") [Ra2](files/firmware/ra2_firmware_31.0.hex "Ra2 firmware V31.0")|Fix removal from scanner list.<br>Ignore RX packets during frequency change.<br>RS41/C50: Send "descent" flag.<br>RS41: Report battery voltage.<br>RS41: Report model name (e.g. RS41-SGP).<br>RS41: Enable raw data logging.<br>RS92: Ignore satellites with bad SNR (< 3).<br>RS92: Simplify climb rate estimation (leave it to app).<br>RS92: Report #sats used for position solution.<br>|
 |30.3|[Ra1](files/firmware/ra1_firmware_30.3.hex "Ra1 firmware V30.3") [Ra2](files/firmware/ra2_firmware_30.3.hex "Ra2 firmware V30.3")|Last fix of automatic attenuator logic for today...|
