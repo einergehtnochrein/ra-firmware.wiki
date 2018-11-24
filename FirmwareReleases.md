@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|34.0|[Ra1](files/firmware/ra1_firmware_34.0.hex "Ra1 firmware V34.0") [Ra2](files/firmware/ra2_firmware_34.0.hex "Ra2 firmware V34.0")|M10: Supressinvalid GPS positions.<br>Spectrum view: Fix frequency offset bug.<br>Spectrum view: Implement range control.|
 |33.0|[Ra1](files/firmware/ra1_firmware_33.0.hex "Ra1 firmware V33.0") [Ra2](files/firmware/ra2_firmware_33.0.hex "Ra2 firmware V33.0")|M10: Many improvements to GPS decoding. Show temperature.<br>Transmit Ra battery voltage to host.|
 |32.1|[Ra1](files/firmware/ra1_firmware_32.1.hex "Ra1 firmware V32.1") [Ra2](files/firmware/ra2_firmware_32.1.hex "Ra2 firmware V32.1")|PILOTSONDE: Evaluate frame CRC. Drop invalid frames.<br>|
 |32.0|[Ra1](files/firmware/ra1_firmware_32.0.hex "Ra1 firmware V32.0") [Ra2](files/firmware/ra2_firmware_32.0.hex "Ra2 firmware V32.0")|RS41: Protect against invalid GPS position.<br>BEACON: Support additional message format.<br>PILOTSONDE: Add new decoder for Meteomodem PilotSonde.<br>|
