@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|35.0|[Ra1](files/firmware/ra1_firmware_35.0.hex "Ra1 firmware V35.0") [Ra2](files/firmware/ra2_firmware_35.0.hex "Ra2 firmware V35.0")|RS41: Show kill timer countdown.<br>Misc: Add support for Meisei sonde (is it iMS-100 or RS-11? No test device...)|
 |34.0|[Ra1](files/firmware/ra1_firmware_34.0.hex "Ra1 firmware V34.0") [Ra2](files/firmware/ra2_firmware_34.0.hex "Ra2 firmware V34.0")|M10: Supressinvalid GPS positions.<br>Spectrum view: Fix frequency offset bug.<br>Spectrum view: Implement range control.|
 |33.0|[Ra1](files/firmware/ra1_firmware_33.0.hex "Ra1 firmware V33.0") [Ra2](files/firmware/ra2_firmware_33.0.hex "Ra2 firmware V33.0")|M10: Many improvements to GPS decoding. Show temperature.<br>Transmit Ra battery voltage to host.|
 |32.1|[Ra1](files/firmware/ra1_firmware_32.1.hex "Ra1 firmware V32.1") [Ra2](files/firmware/ra2_firmware_32.1.hex "Ra2 firmware V32.1")|PILOTSONDE: Evaluate frame CRC. Drop invalid frames.<br>|
