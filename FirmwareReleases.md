@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|35.2|[Ra1](files/firmware/ra1_firmware_35.2.hex "Ra1 firmware V35.2") [Ra2](files/firmware/ra2_firmware_35.2.hex "Ra2 firmware V35.2")|iMS-100: Fix serial number.<br>iMS-100: Send serial numbers of sensor boom and PCB.<br>iMS-100: More GPS data (speed/direction).<br>RS41: Send Si4032 temperature.<br>RS41: Fix display for RS41-SGM.|
 |35.1|[Ra1](files/firmware/ra1_firmware_35.1.hex "Ra1 firmware V35.1") [Ra2](files/firmware/ra2_firmware_35.1.hex "Ra2 firmware V35.1")|iMS-100: Initial support for GPS position ok.<br>iMS-100: Show temperature (but value still wildly inaccurate).<br>iMS-100: Show serial number.|
 |35.0|[Ra1](files/firmware/ra1_firmware_35.0.hex "Ra1 firmware V35.0") [Ra2](files/firmware/ra2_firmware_35.0.hex "Ra2 firmware V35.0")|RS41: Show kill timer countdown.<br>Misc: Add support for Meisei sonde (is it iMS-100 or RS-11? No test device...)|
 |34.0|[Ra1](files/firmware/ra1_firmware_34.0.hex "Ra1 firmware V34.0") [Ra2](files/firmware/ra2_firmware_34.0.hex "Ra2 firmware V34.0")|M10: Supressinvalid GPS positions.<br>Spectrum view: Fix frequency offset bug.<br>Spectrum view: Implement range control.|
