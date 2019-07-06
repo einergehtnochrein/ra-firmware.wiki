@@ -2,7 +2,8 @@
 
 | Version | Download | Changelog |
 |---|---|---|
-|36.0|[Ra1](files/firmware/ra1_firmware_36.0.hex "Ra1 firmware V36.0") [Ra2](files/firmware/ra2_firmware_36.0.hex "Ra2 firmware V36.0")|RS41: Decode short PTU frames (RS41-SGM).<br>Misc: Fix UART hardware handshake.<br>Misc: Update USB vendor string.<br>BL652: Move to own file.<br>BL652: Report firmware version (requires app >= V28).|
+|37.0|[Ra1](files/firmware/ra1_firmware_37.0.hex "Ra1 firmware V37.0") [Ra2](files/firmware/ra2_firmware_37.0.hex "Ra2 firmware V37.0")|USB: Ra registers as soundcard (input) and serial port.<br>Misc: Improve standby power consumption (15% reduction).|
+|36.0|[Ra2](files/firmware/ra2_firmware_36.0.hex "Ra2 firmware V36.0")|RS41: Decode short PTU frames (RS41-SGM).<br>Misc: Fix UART hardware handshake.<br>Misc: Update USB vendor string.<br>BL652: Move to own file.<br>BL652: Report firmware version (requires app >= V28).|
 |35.2|[Ra1](files/firmware/ra1_firmware_35.2.hex "Ra1 firmware V35.2") [Ra2](files/firmware/ra2_firmware_35.2.hex "Ra2 firmware V35.2")|iMS-100: Fix serial number.<br>iMS-100: Send serial numbers of sensor boom and PCB.<br>iMS-100: More GPS data (speed/direction).<br>RS41: Send Si4032 temperature.<br>RS41: Fix display for RS41-SGM.|
 |35.1|[Ra1](files/firmware/ra1_firmware_35.1.hex "Ra1 firmware V35.1") [Ra2](files/firmware/ra2_firmware_35.1.hex "Ra2 firmware V35.1")|iMS-100: Initial support for GPS position ok.<br>iMS-100: Show temperature (but value still wildly inaccurate).<br>iMS-100: Show serial number.|
 |35.0|[Ra1](files/firmware/ra1_firmware_35.0.hex "Ra1 firmware V35.0") [Ra2](files/firmware/ra2_firmware_35.0.hex "Ra2 firmware V35.0")|RS41: Show kill timer countdown.<br>Misc: Add support for Meisei sonde (is it iMS-100 or RS-11? No test device...)|
