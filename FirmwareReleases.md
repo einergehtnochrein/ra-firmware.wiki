@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|38.1|[Ra2](files/firmware/ra2_firmware_38.1.hex "Ra2 firmware V38.1")|PILOTSONDE: Accept inverted signal (used by new sonde hardware revision 10)|
 |38.0|[Ra2](files/firmware/ra2_firmware_38.0.hex "Ra2 firmware V38.0")|DFM: Begin transfer to new sonde type detector.<br>iMet: Fix stupid bug (wrong DSP handler was used).<br>iMet: Add audio output via USB.<br>RS92: Report age of ephemeris data.<br>Misc: Flush UART TX buffer when Smartphone connects.<br>Misc: Improve standby power consumption (25% reduction).<br>Misc: Increase an internal voltage. Some CPU's wouldn't run at 48 MHz!|
 |37.0|[Ra1](files/firmware/ra1_firmware_37.0.hex "Ra1 firmware V37.0") [Ra2](files/firmware/ra2_firmware_37.0.hex "Ra2 firmware V37.0")|USB: Ra registers as soundcard (input) and serial port.<br>Misc: Improve standby power consumption (15% reduction).|
 |36.0|[Ra2](files/firmware/ra2_firmware_36.0.hex "Ra2 firmware V36.0")|RS41: Decode short PTU frames (RS41-SGM).<br>Misc: Fix UART hardware handshake.<br>Misc: Update USB vendor string.<br>BL652: Move to own file.<br>BL652: Report firmware version (requires app >= V28).|
