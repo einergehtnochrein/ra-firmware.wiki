@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|39.1|[Ra2](files/firmware/ra2_firmware_39.1.hex "Ra2 firmware V39.1")|PILOTSONDE: Fix max deviation (for PS hardware V10).<br>|
 |39.0|[Ra2](files/firmware/ra2_firmware_39.0.hex "Ra2 firmware V39.0")|iMet: Fix altitude offset (5000 m).<br>PILOTSONDE: Increase demodulator bandwidth (for PS hardware V10).<br>Misc: Implement deep-sleep mode of MCU to drastically reduce standby current.<br>Misc: Bugfixes in UART, GPIO and clock drivers.|
 |38.1|[Ra2](files/firmware/ra2_firmware_38.1.hex "Ra2 firmware V38.1")|PILOTSONDE: Accept inverted signal (used by new sonde hardware revision 10)|
 |38.0|[Ra2](files/firmware/ra2_firmware_38.0.hex "Ra2 firmware V38.0")|DFM: Begin transfer to new sonde type detector.<br>iMet: Fix stupid bug (wrong DSP handler was used).<br>iMet: Add audio output via USB.<br>RS92: Report age of ephemeris data.<br>Misc: Flush UART TX buffer when Smartphone connects.<br>Misc: Improve standby power consumption (25% reduction).<br>Misc: Increase an internal voltage. Some CPU's wouldn't run at 48 MHz!|
