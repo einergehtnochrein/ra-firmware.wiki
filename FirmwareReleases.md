@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|40.0|[Ra2](files/firmware/ra2_firmware_40.0.hex "Ra2 firmware V40.0")|Add support for Jinyang sonde RSG-20A.<br>|
 |39.1|[Ra2](files/firmware/ra2_firmware_39.1.hex "Ra2 firmware V39.1")|PILOTSONDE: Fix max deviation (for PS hardware V10).<br>|
 |39.0|[Ra2](files/firmware/ra2_firmware_39.0.hex "Ra2 firmware V39.0")|iMet: Fix altitude offset (5000 m).<br>PILOTSONDE: Increase demodulator bandwidth (for PS hardware V10).<br>Misc: Implement deep-sleep mode of MCU to drastically reduce standby current.<br>Misc: Bugfixes in UART, GPIO and clock drivers.|
 |38.1|[Ra2](files/firmware/ra2_firmware_38.1.hex "Ra2 firmware V38.1")|PILOTSONDE: Accept inverted signal (used by new sonde hardware revision 10)|
