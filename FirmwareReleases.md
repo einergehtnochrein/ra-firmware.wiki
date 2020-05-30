@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|42.3|[Ra1](files/firmware/ra1_firmware_42.3.hex "Ra1 firmware V42.3") [Ra2](files/firmware/ra2_firmware_42.3.hex "Ra2 firmware V42.3")|M20: Fix: lat/lon are signed integer fields.<br>M20: Serial number decoding complete.<br>|
 |42.2|[Ra1](files/firmware/ra1_firmware_42.2.hex "Ra1 firmware V42.2") [Ra2](files/firmware/ra2_firmware_42.2.hex "Ra2 firmware V42.2")|M20: Slight improvement for serial number decoding.<br>|
 |42.1|[Ra1](files/firmware/ra1_firmware_42.1.hex "Ra1 firmware V42.1") <s>Ra2</s>|Fix broken PDM lib (caused Ra1 to get stuck upon wakeup from AFSK mode).<br>
 |42.0|<s>Ra1</s> [Ra2](files/firmware/ra2_firmware_42.0.hex "Ra2 firmware V42.0")|M20: Add support for new sonde type M20.<br>C50: Send more data fields (firmware version, GPS interferer status).<br>
