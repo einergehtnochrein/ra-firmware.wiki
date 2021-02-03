@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|44.0|[Ra1](files/firmware/ra1_firmware_44.0.hex "Ra1 firmware V44.0") [Ra2](files/firmware/ra2_firmware_44.0.hex "Ra2 firmware V44.0")|RS41: Tons of improvements to PTU and other sensor readings.<br>|
 |43.0|[Ra1](files/firmware/ra1_firmware_43.0.hex "Ra1 firmware V43.0") [Ra2](files/firmware/ra2_firmware_43.0.hex "Ra2 firmware V43.0")|DFM: Replace HDOP by the correct EHPE (estimated position error).<br>DFM/M20/RS41/RS92: Consolidate geoid height correction.<br>RS41: Tons of improvements to PTU and other sensor readings.<br>|
 |42.3|[Ra1](files/firmware/ra1_firmware_42.3.hex "Ra1 firmware V42.3") [Ra2](files/firmware/ra2_firmware_42.3.hex "Ra2 firmware V42.3")|M20: Fix: lat/lon are signed integer fields.<br>M20: Serial number decoding complete.<br>|
 |42.2|[Ra1](files/firmware/ra1_firmware_42.2.hex "Ra1 firmware V42.2") [Ra2](files/firmware/ra2_firmware_42.2.hex "Ra2 firmware V42.2")|M20: Slight improvement for serial number decoding.<br>|
