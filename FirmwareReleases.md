@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|45.2|[Ra1](files/firmware/ra1_firmware_45.2.hex "Ra1 firmware V45.2") [Ra2](files/firmware/ra2_firmware_45.2.hex "Ra2 firmware V45.2")|RS41: Improve humidity calculation for sondes without pressure sensor.<br>RS41: Prepare for C++ compatibility.<br>Misc: Add unit test framework (CppUTest).<br>Misc: Unit tests for RS41PTU, CRC, Reed-Solomon.<br>|
 |45.1|[Ra1](files/firmware/ra1_firmware_45.1.hex "Ra1 firmware V45.1") [Ra2](files/firmware/ra2_firmware_45.1.hex "Ra2 firmware V45.1")|MRZ: Allow both signal polarities.<br>|
 |45.0|[Ra1](files/firmware/ra1_firmware_45.0.hex "Ra1 firmware V45.0") [Ra2](files/firmware/ra2_firmware_45.0.hex "Ra2 firmware V45.0")|RS41: Send raw XDATA.<br>IMET: Add log output.<br>MRZ: Preliminary support. NOT TESTED WITH REAL SONDE YET, MAY HAVE WRONG SIGNAL POLARITY.<br>|
 |44.0|[Ra1](files/firmware/ra1_firmware_44.0.hex "Ra1 firmware V44.0") [Ra2](files/firmware/ra2_firmware_44.0.hex "Ra2 firmware V44.0")|RS41: Tons of improvements to PTU and other sensor readings.<br>|
