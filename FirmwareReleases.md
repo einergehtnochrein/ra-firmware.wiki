@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|46.0|[Ra1](files/firmware/ra1_firmware_46.0.hex "Ra1 firmware V46.0") [Ra2](files/firmware/ra2_firmware_46.0.hex "Ra2 firmware V46.0")|Misc: Fix linker issues with newer GCC (>= 2017-q4).<br>Misc: M0+ now does the Manchester/Biphase handling for all  sondes.<br>M20: Send CPU temperature, battery voltage.<br>M20: support pressure sensor.<br>M20: Humidity sensor: RH and temperature (first guess).<br>Ra1: Fix broken AFSK/PM modes.<br>M20: Accept missing inner CRC (newer M20 firmware >= 6).<br>|
 |45.2|[Ra1](files/firmware/ra1_firmware_45.2.hex "Ra1 firmware V45.2") [Ra2](files/firmware/ra2_firmware_45.2.hex "Ra2 firmware V45.2")|RS41: Improve humidity calculation for sondes without pressure sensor.<br>RS41: Prepare for C++ compatibility.<br>Misc: Add unit test framework (CppUTest).<br>Misc: Unit tests for RS41PTU, CRC, Reed-Solomon.<br>|
 |45.1|[Ra1](files/firmware/ra1_firmware_45.1.hex "Ra1 firmware V45.1") [Ra2](files/firmware/ra2_firmware_45.1.hex "Ra2 firmware V45.1")|MRZ: Allow both signal polarities.<br>|
 |45.0|[Ra1](files/firmware/ra1_firmware_45.0.hex "Ra1 firmware V45.0") [Ra2](files/firmware/ra2_firmware_45.0.hex "Ra2 firmware V45.0")|RS41: Send raw XDATA.<br>IMET: Add log output.<br>MRZ: Preliminary support. NOT TESTED WITH REAL SONDE YET, MAY HAVE WRONG SIGNAL POLARITY.<br>|
