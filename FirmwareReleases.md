@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|49.0|[Ra1](files/firmware/ra1_firmware_49.0.hex "Ra1 firmware V49.0") [Ra2](files/firmware/ra2_firmware_49.0.hex "Ra2 firmware V49.0")|iMS-100: Send humidity.<br>iMS-100: Send main temperature.<br>iMS-100: Send CPU temperature.<br>iMS-100: Send radio temperature.<br>iMS-100: Send used/visible sats.<br>|
 |48.0|[Ra1](files/firmware/ra1_firmware_48.0.hex "Ra1 firmware V48.0") [Ra2](files/firmware/ra2_firmware_48.0.hex "Ra2 firmware V48.0")|M20: Fix serial number.<br>Ra1: Fix handshake with BL652.<br>iMet-4C: Send additional values from PTUX packet.<br>DFM: Fix broken fields 'climb rate/used sats'.<br>iMS-100: Decode climb rate.<br>iMS-100: Fix speed (sonde sends in knots).<br>|
 |47.0|<s>Ra1</s> [Ra2](files/firmware/ra2_firmware_47.0.hex "Ra2 firmware V47.0")|MP3-H1: Process serial numbers.<br>MP3-H1: Fix raw data logging.<br>MP3-H1: Add PTU.<br>C50: Add new sonde ID 160.<br>DFM: Support all three GPS modes (normal/"Africa"/XDATA).<br>DFM: Add XDATA support.<br>|
 |46.1|<s>Ra1</s> [Ra2](files/firmware/ra2_firmware_46.1.hex "Ra2 firmware V46.1")|Ra2: Reduce leakage in ADC input.<br>RS41: Force logging for SGM sondes.<br>BL652: Small current reduction.<br>Fix error in ADC initialization (Some Ra wouldn't show VBAT).<br>DFM: Send EVPE field.<br>|
