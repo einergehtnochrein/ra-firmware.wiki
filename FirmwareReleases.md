@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|50.1|[Ra1](files/firmware/ra1_firmware_50.1.hex "Ra1 firmware V50.1") [Ra2](files/firmware/ra2_firmware_50.1.hex "Ra2 firmware V50.1")|CF-06: Decode serial number.<br>|
 |50.0|[Ra1](files/firmware/ra1_firmware_50.0.hex "Ra1 firmware V50.0") [Ra2](files/firmware/ra2_firmware_50.0.hex "Ra2 firmware V50.0")|Add support for Chinese sonde CF-06-AH.<br>Misc: More flexible Reed-Solomon decoder (CF-06-AH uses RS(255,249)).<br>M10/M20: Preparations for common detector.<br>|
 |49.1|[Ra1](files/firmware/ra1_firmware_49.1.hex "Ra1 firmware V49.1") [Ra2](files/firmware/ra2_firmware_49.1.hex "Ra2 firmware V49.1")|RS41: Improve detection/reporting of SGM variant.<br>iMS-100: Fix use of calibration coefficients for main temperature sensor.<br>iMS-100: Send humidity sensor temperature.<br>iMS-100: Detect broken main temperature sensor.<br>|
 |49.0|[Ra1](files/firmware/ra1_firmware_49.0.hex "Ra1 firmware V49.0") [Ra2](files/firmware/ra2_firmware_49.0.hex "Ra2 firmware V49.0")|iMS-100: Send humidity.<br>iMS-100: Send main temperature.<br>iMS-100: Send CPU temperature.<br>iMS-100: Send radio temperature.<br>iMS-100: Send used/visible sats.<br>|
