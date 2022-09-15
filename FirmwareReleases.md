@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|51.1|[Ra1](files/firmware/ra1_firmware_51.1.hex "Ra1 firmware V51.1") [Ra2](files/firmware/ra2_firmware_51.1.hex "Ra2 firmware V51.1")|CF06: PTU support (Tmain, Trh, RH, Vbat, Tcpu).<br>|
 |51.0|[Ra1](files/firmware/ra1_firmware_51.0.hex "Ra1 firmware V51.0") [Ra2](files/firmware/ra2_firmware_51.0.hex "Ra2 firmware V51.0")|Add support for Chinese sonde GTH3 (App >= V37).<br>|
 |50.1|[Ra1](files/firmware/ra1_firmware_50.1.hex "Ra1 firmware V50.1") [Ra2](files/firmware/ra2_firmware_50.1.hex "Ra2 firmware V50.1")|CF-06: Decode serial number.<br>|
 |50.0|[Ra1](files/firmware/ra1_firmware_50.0.hex "Ra1 firmware V50.0") [Ra2](files/firmware/ra2_firmware_50.0.hex "Ra2 firmware V50.0")|Add support for Chinese sonde CF-06-AH (App >= V36).<br>Misc: More flexible Reed-Solomon decoder (CF-06-AH uses RS(255,249)).<br>M10/M20: Preparations for common detector.<br>|
