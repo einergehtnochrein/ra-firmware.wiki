@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|52.0|[Ra1](files/firmware/ra1_firmware_52.0.hex "Ra1 firmware V52.0") [Ra2](files/firmware/ra2_firmware_52.0.hex "Ra2 firmware V52.0")|Add support for new Sonde Vikram PS-B3.<br>Fix: S-Meter got stuck after sleep mode.|
 |51.1|[Ra1](files/firmware/ra1_firmware_51.1.hex "Ra1 firmware V51.1") [Ra2](files/firmware/ra2_firmware_51.1.hex "Ra2 firmware V51.1")|CF06: PTU support (Tmain, Trh, RH, Vbat, Tcpu).<br>|
 |51.0|[Ra1](files/firmware/ra1_firmware_51.0.hex "Ra1 firmware V51.0") [Ra2](files/firmware/ra2_firmware_51.0.hex "Ra2 firmware V51.0")|Add support for Chinese sonde GTH3 (App >= V37).<br>|
 |50.1|[Ra1](files/firmware/ra1_firmware_50.1.hex "Ra1 firmware V50.1") [Ra2](files/firmware/ra2_firmware_50.1.hex "Ra2 firmware V50.1")|CF-06: Decode serial number.<br>|
