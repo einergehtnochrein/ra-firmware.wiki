@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|53.0|[Ra1](files/firmware/ra1_firmware_53.0.hex "Ra1 firmware V53.0") [Ra2](files/firmware/ra2_firmware_53.0.hex "Ra2 firmware V53.0")|Add support for new sonde iMet-54.<br>iMS-100: Fix altitude (geoid correction).<br>Misc: All sondes remember RSSI of last frame received.<br>Misc: Add real time marker to all sonde position reports.|
 |52.1|[Ra1](files/firmware/ra1_firmware_52.1.hex "Ra1 firmware V52.1") [Ra2](files/firmware/ra2_firmware_52.1.hex "Ra2 firmware V52.1")|Fix error in BLE communication.|
 |52.0|[Ra1](files/firmware/ra1_firmware_52.0.hex "Ra1 firmware V52.0") [Ra2](files/firmware/ra2_firmware_52.0.hex "Ra2 firmware V52.0")|Add support for new Sonde Vikram PS-B3.<br>Fix: S-Meter got stuck after sleep mode.|
 |51.1|[Ra1](files/firmware/ra1_firmware_51.1.hex "Ra1 firmware V51.1") [Ra2](files/firmware/ra2_firmware_51.1.hex "Ra2 firmware V51.1")|CF06: PTU support (Tmain, Trh, RH, Vbat, Tcpu).<br>|
