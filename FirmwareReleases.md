@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|53.2|[Ra1](files/firmware/ra1_firmware_53.2.hex "Ra1 firmware V53.2") [Ra2](files/firmware/ra2_firmware_53.2.hex "Ra2 firmware V53.2")|Fix sonde type selection.<br>iMet-54: Add various sensors (pressure, temperature, battery).<br>**NOTE: iMet-54 seems to fail on Ra1. Under investigation.**|
 |53.1|[Ra1](files/firmware/ra1_firmware_53.1.hex "Ra1 firmware V53.1") [Ra2](files/firmware/ra2_firmware_53.1.hex "Ra2 firmware V53.1")|iMet-54: Fix list delete function.<br>iMet-54: Fix GPS position.<br>**NOTE: iMet-54 seems to fail on Ra1. Under investigation.**|
 |53.0|[Ra1](files/firmware/ra1_firmware_53.0.hex "Ra1 firmware V53.0") [Ra2](files/firmware/ra2_firmware_53.0.hex "Ra2 firmware V53.0")|Add support for new sonde iMet-54.<br>iMS-100: Fix altitude (geoid correction).<br>Misc: All sondes remember RSSI of last frame received.<br>Misc: Add real time marker to all sonde position reports.|
 |52.1|[Ra1](files/firmware/ra1_firmware_52.1.hex "Ra1 firmware V52.1") [Ra2](files/firmware/ra2_firmware_52.1.hex "Ra2 firmware V52.1")|Fix error in BLE communication.|
