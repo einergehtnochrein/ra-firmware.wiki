@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|53.4|[Ra1](files/firmware/ra1_firmware_53.4.hex "Ra1 firmware V53.4") [Ra2](files/firmware/ra2_firmware_53.4.hex "Ra2 firmware V53.4")|Fix stupid bug in last "fix"...|
 |53.3|[Ra1](files/firmware/ra1_firmware_53.3.hex "Ra1 firmware V53.3") [Ra2](files/firmware/ra2_firmware_53.3.hex "Ra2 firmware V53.3")|Fix timestamps in position reports|
 |53.2|[Ra1](files/firmware/ra1_firmware_53.2.hex "Ra1 firmware V53.2") [Ra2](files/firmware/ra2_firmware_53.2.hex "Ra2 firmware V53.2")|Fix sonde type selection.<br>iMet-54: Add various sensors (pressure, temperature, battery).<br>**NOTE: iMet-54 seems to fail on Ra1. Under investigation.**|
 |53.1|[Ra1](files/firmware/ra1_firmware_53.1.hex "Ra1 firmware V53.1") [Ra2](files/firmware/ra2_firmware_53.1.hex "Ra2 firmware V53.1")|iMet-54: Fix list delete function.<br>iMet-54: Fix GPS position.<br>**NOTE: iMet-54 seems to fail on Ra1. Under investigation.**|
