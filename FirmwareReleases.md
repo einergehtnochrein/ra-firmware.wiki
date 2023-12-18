@@ -2,6 +2,7 @@
 
 | Version | Download | Changelog |
 |---|---|---|
+|54.0|[Ra1](files/firmware/ra1_firmware_54.0.hex "Ra1 firmware V54.0") [Ra2](files/firmware/ra2_firmware_54.0.hex "Ra2 firmware V54.0")<br>[Ra2_compat](files/firmware/ra2_firmware_54.0_compat.hex "Ra2 firmware V54.0 for loader version < 4")|RS41: Fix position error.<br>&nbsp;&nbsp;&nbsp;&nbsp;(Was only working on 1/8 of Earth's surface...)<br>S1: Add support for Windsond S1 (only with ADF7021 chip, not ADF7021-N)<br>&nbsp;&nbsp;&nbsp;&nbsp;S1 modulation parameters are beyond even ADF7021 capabilities, and decoding is not guarateed.<br>Misc: Support ADF7021 variants<br>Misc: Add audio monitor function (App >= V38). Only Ra2.<br>**NOTE: If your Ra has a loader version before V4, use the [Ra2_compat](files/firmware/ra2_firmware_54.0_compat.hex "Ra2 firmware V54.0 for loader version < 4") hex file instead of the regular file.**|
 |53.4|[Ra1](files/firmware/ra1_firmware_53.4.hex "Ra1 firmware V53.4") [Ra2](files/firmware/ra2_firmware_53.4.hex "Ra2 firmware V53.4")|Fix stupid bug in last "fix"...|
 |53.3|[Ra1](files/firmware/ra1_firmware_53.3.hex "Ra1 firmware V53.3") [Ra2](files/firmware/ra2_firmware_53.3.hex "Ra2 firmware V53.3")|Fix timestamps in position reports|
 |53.2|[Ra1](files/firmware/ra1_firmware_53.2.hex "Ra1 firmware V53.2") [Ra2](files/firmware/ra2_firmware_53.2.hex "Ra2 firmware V53.2")|Fix sonde type selection.<br>iMet-54: Add various sensors (pressure, temperature, battery).<br>**NOTE: iMet-54 seems to fail on Ra1. Under investigation.**|
